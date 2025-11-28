@@ -1,0 +1,178 @@
+{
+  "menu": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "service": "services"
+  },
+
+  "services": {
+    "title": "Our Services",
+    "description": "Complete import/export solutions tailored to your needs",
+    "items": [
+      {
+        "title": "Import/Export",
+        "description": "Full management of your international commercial operations between West Africa and Europe with unmatched expertise."
+      },
+      {
+        "title": "Logistics",
+        "description": "Optimized logistics solutions for safe maritime and land transport of your goods."
+      },
+      {
+        "title": "Business Consulting",
+        "description": "Strategic support and consulting to grow your activities in African and European markets."
+      }
+    ]
+  },
+
+  "products": {
+    "title": "Our Products",
+    "description": "High-quality products designed to meet the demands of the international market",
+
+    "items": [
+      {
+        "title": "Cotton",
+        "description": "Purchase and sale of premium cotton sourced from West Africa. We guarantee international standards and full traceability.",
+        "features": [
+          "High–quality fiber cotton",
+          "International certification",
+          "Volumes adapted to your needs"
+        ]
+      },
+      {
+        "title": "Oil",
+        "description": "Trading of crude oil and refined products between West Africa and Europe. Recognized expertise in the energy sector.",
+        "features": [
+          "Crude and refined oil",
+          "Full regulatory compliance",
+          "Secure and reliable delivery"
+        ]
+      }
+    ]
+  },
+
+  "about": {
+    "title": "About Us",
+
+    "desc1": "Socones SA is a leading company in the import/export sector between West Africa, Europe and Asia. We specialize in the trade of cotton and oil, with deep expertise in both African and European markets.",
+    "desc2": "Our mission is to facilitate global trade by providing high–quality services, optimized logistics, and personalized support to each of our clients.",
+
+    "exp": {
+      "num": "25+",
+      "title": "Years of experience"
+    },
+
+    "clients": {
+      "num": "500+",
+      "title": "Satisfied clients"
+    },
+
+    "values": {
+      "title": "Our Values",
+      "items": [
+        {
+          "title": "Excellence",
+          "description": "High quality standards in all our operations"
+        },
+        {
+          "title": "Reliability",
+          "description": "A trusted partner for your transactions"
+        },
+        {
+          "title": "Innovation",
+          "description": "Modern and effective solutions"
+        }
+      ]
+    }
+  },
+
+  "contact": {
+    "title": "Contact Us",
+    "title2": "Send us a message",
+    "description": "We are here to answer all your questions and support you in your projects",
+    "clickableText": "Click to send an email",
+
+    "labelname": "Full name",
+    "placeholdername": "Your name",
+    "labelEmail": "Email",
+    "placeholderemail": "your.email@exemple.com",
+    "labelSujet": "Sujet",
+    "placeholdereSujet": "Tobic of your message",
+    "labelMessage": "Message",
+    "placeholdereMessage": "Your message...",
+    "btnreset": "Reset",
+    "btnsend": "Send",
+    "toast": "Your Email has been sent !",
+    
+    "email": {
+      "title": "Email",
+      "details": [
+        "contact@socones.com",
+        "info@socones.com"
+      ],
+      "clickable": true
+    },
+    
+    "phone": {
+      "title": "Phone",
+      "details": [
+        "+229 01 95 47 30 16",
+        "+233 554 019 896"
+      ],
+      "clickable": false
+    },
+    
+    "location": {
+      "title": "Location",
+      "details": [
+        "Head office, Benin",
+        "Subsidiaries, West African countries"
+      ],
+      "clickable": false
+    }
+  },
+
+  "footerEntreprise": {
+    "title": "Enterprise",
+    "li1title": "Introduction",
+    "li2title": "Our Vision",
+    "li3title": "Values",
+    "li4title": "Management team"
+  },
+
+"footerActivity": {
+    "title": "Activities",
+    "li1title": "Import",
+    "li2title": "Export",
+    "li3title": "Logistic & Transport",
+    "li4title": "Advice & Regulation"
+    
+  },
+
+"footerProduits": {
+    "title": "Products",
+    "li1title": "Cotton fiber",
+    "li2title": "Crude oil",
+    "li3title": "Refined products"
+    
+  },
+
+"footerSocones": {
+    "name": "Socones",
+    "menu": "Navigation",
+    "copyring": "Socones SA. All rights reserved.",
+    "description": "Your strategic partner for import/export, logistics and trade of raw materials between Africa, Europe and Asia."
+    
+  },
+
+  "hero": {
+    "h1title": "Leader in Import/Export",
+    "bouton": "Contact-us",
+    "span": "WEST AFRICA COTTON TO EUROPE AND ASIA",
+    "description": "Your trusted partner for international cotton and oil trade. Excellence, reliability and expertise for years."
+    
+  }
+
+
+}

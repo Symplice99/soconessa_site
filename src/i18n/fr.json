@@ -1,0 +1,183 @@
+{
+  "menu": {
+    "home": "Accueil",
+    "products": "Produits",
+    "about": "À propos",
+    "contact": "Contact",
+    "service": "services"
+  },
+
+
+  "services": {
+    "title": "Nos Services",
+    "description": "Des solutions complètes d'import/export adaptées à vos besoins",
+    "items": [
+      {
+        "title": "Import/Export",
+        "description": "Gestion complète de vos opérations commerciales internationales entre l'Afrique de l'Ouest et l'Europe avec une expertise inégalée."
+      },
+      {
+        "title": "Logistique",
+        "description": "Solutions logistiques optimisées pour le transport maritime et terrestre de vos marchandises en toute sécurité."
+      },
+      {
+        "title": "Conseil Commercial",
+        "description": "Accompagnement stratégique et conseil pour développer vos activités sur les marchés africains et européens."
+      }
+    ]
+  },
+
+  "products": {
+    "title": "Nos Produits",
+    "description": "Des produits de qualité supérieure pour répondre aux exigences du marché international",
+
+    "items": [
+      {
+        "title": "Coton",
+        "description": "Achat et vente de coton de première qualité en provenance d'Afrique de l'Ouest. Nous garantissons des standards internationaux et une traçabilité complète.",
+        "features": [
+          "Coton fibre de qualité supérieure",
+          "Certification internationale",
+          "Volumes adaptés à vos besoins"
+        ]
+      },
+      {
+        "title": "Pétrole",
+        "description": "Commerce de pétrole brut et produits raffinés entre l'Afrique de l'Ouest et l'Europe. Expertise reconnue dans le secteur énergétique.",
+        "features": [
+          "Pétrole brut et raffiné",
+          "Conformité réglementaire totale",
+          "Livraison sécurisée et fiable"
+        ]
+      }
+    ]
+  },
+
+
+"about": {
+  "title": "À Propos de nous",
+
+  "desc1": "Socones SA est une entreprise leader dans le domaine de l'import/export entre l'Afrique de l'Ouest, l'Europe et l'Asie. Nous nous spécialisons dans le commerce de coton et de pétrole, avec une expertise approfondie des marchés africains et européens.",
+  "desc2": "Notre mission est de faciliter les échanges commerciaux internationaux en offrant des services de qualité supérieure, une logistique optimisée et un accompagnement personnalisé à chacun de nos clients.",
+
+  "exp": {
+    "num": "25+",
+    "title": "Années d'expérience"
+  },
+
+  "clients": {
+    "num": "500+",
+    "title": "Clients satisfaits"
+  },
+
+  "values": {
+    "title": "Nos Valeurs",
+    "items": [
+      {
+        "title": "Excellence",
+        "description": "Des standards de qualité élevés dans toutes nos opérations"
+      },
+      {
+        "title": "Fiabilité",
+        "description": "Un partenaire de confiance pour vos transactions"
+      },
+      {
+        "title": "Innovation",
+        "description": "Des solutions modernes et efficaces"
+      }
+    ]
+  }
+},
+
+"contact": {
+    "title": "Contactez-nous",
+    "title2": "Envoyez-nous un message",
+    "description": "Nous sommes à votre écoute pour répondre à toutes vos questions et vous accompagner dans vos projets",
+    "clickableText": "Cliquez pour envoyer un email",
+
+    "labelname": "Nom complet",
+    "placeholdername": "Votre nom",
+    "labelEmail": "Email",
+    "placeholderemail": "votre.email@exemple.com",
+    "labelSujet": "Sujet",
+    "placeholdereSujet": "Sujet de votre message",
+    "labelMessage": "Message",
+    "placeholdereMessage": "Votre message...",
+    "btnreset": "Annuler",
+    "btnsend": "Envoyer",
+    "toast": "Votre Email a été envoyé !",
+    
+    "email": {
+      "title": "Email",
+      "details": [
+        "contact@socones.com",
+        "info@socones.com"
+      ],
+      "clickable": true
+    },
+    
+    "phone": {
+      "title": "Téléphone",
+      "details": [
+        "+229 01 95 47 30 16",
+        "+233 554 019 896"
+      ],
+      "clickable": false
+    },
+    
+    "location": {
+      "title": "Localisation",
+      "details": [
+        "Direction, Bénin",
+        "Autres filliales, pays de l'Afrique de l'Ouest"
+      ],
+      "clickable": false
+    }
+  },
+
+"footerEntreprise": {
+    "title": "Entreprise",
+    "li1title": "Présentation",
+    "li2title": "Notre Vision",
+    "li3title": "Valeurs",
+    "li4title": "Équipe dirigeante"
+    
+  },
+
+"footerActivity": {
+    "title": "Activités",
+    "li1title": "Importation",
+    "li2title": "Exportation",
+    "li3title": "Logistique & Transport",
+    "li4title": "Conseil & Régulation"
+    
+  },
+
+"footerProduits": {
+    "title": "Produits",
+    "li1title": "Coton fibre",
+    "li2title": "Pétrole brut",
+    "li3title": "Produits raffinés",
+    "li4title": "Produits agricoles"
+    
+  },
+
+"footerSocones": {
+    "name": "Socones",
+    "menu": "Navigation",
+    "copyring": "Socones SA. Tous droits réservés.",
+    "description": "Votre partenaire stratégique pour l’import/export, la logistique et le commerce de matières premières entre l’Afrique, l’Europe et l’Asie."
+    
+  },
+
+"hero": {
+    "h1title": "Leader de l'Import/Export",
+    "bouton": "Contactez-nous",
+    "span": "COTON D'AFRIQUE DE L'OUEST VERS L'EUROPE ET L'ASIE",
+    "description": "Votre partenaire de confiance pour le commerce international de coton et de pétrole. Excellence, fiabilité et expertise depuis des années."
+    
+  }
+  
+
+}
+
