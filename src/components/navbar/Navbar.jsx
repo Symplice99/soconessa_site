@@ -101,41 +101,41 @@ useEffect(() => {
             {/* Language Dropdown */}
             <div className="relative hidden md:block">
               <button
-  onClick={() => setLangDropdownOpen(!langDropdownOpen)}
-  className="flex items-center space-x-2 px-4 py-2 rounded-lg border-2 border-slate-200 hover:border-[#10a8e9] transition-colors text-slate-700 font-medium"
->
-  <Globe className="h-5 w-5 text-[#10a8e9]" />
-  <img 
-    src={currentLanguage?.flag} 
-    alt={currentLanguage?.code}
-    className="object-cover w-6 h-4 rounded"
-  />
-  <span>{currentLang}</span>
-  <ChevronDown className={`h-4 w-4 transition-transform ${langDropdownOpen ? 'rotate-180' : ''}`} />
-</button>
+              onClick={() => setLangDropdownOpen(!langDropdownOpen)}
+              className="flex items-center space-x-2 px-4 py-2 rounded-lg border-2 border-slate-200 hover:border-[#10a8e9] transition-colors text-slate-700 font-medium"
+              >
+                  <Globe className="h-5 w-5 text-[#10a8e9]" />
+                  <img 
+                    src={currentLanguage?.flag} 
+                    alt={currentLanguage?.code}
+                    className="object-cover w-6 h-4 rounded"
+                  />
+                  <span>{currentLang}</span>
+                  <ChevronDown className={`h-4 w-4 transition-transform ${langDropdownOpen ? 'rotate-180' : ''}`} />
+            </button>
 
-{langDropdownOpen && (
-  <div className="absolute right-0 w-48 mt-2 overflow-hidden bg-white border rounded-lg shadow-xl border-slate-200">
-    {languages.map((lang) => (
-      <button
-        key={lang.code}
-        onClick={() => handleLanguageChange(lang)}
-        className={`w-full flex items-center space-x-3 px-4 py-3 hover:bg-blue-50 transition-colors ${
-          currentLang === lang.code ? 'bg-blue-100 text-blue-600' : 'text-slate-700'
-        }`}
-      >
-        <img 
-          src={lang.flag} 
-          alt={lang.code}
-          className="object-cover w-8 h-6 rounded shadow-sm"
-        />
-        <span className="font-medium">{lang.name}</span>
-      </button>
-    ))}
-  </div>
-)}
+            {langDropdownOpen && (
+              <div className="absolute right-0 w-48 mt-2 overflow-hidden bg-white border rounded-lg shadow-xl border-slate-200">
+                {languages.map((lang) => (
+                  <button
+                    key={lang.code}
+                    onClick={() => handleLanguageChange(lang)}
+                    className={`w-full flex items-center space-x-3 px-4 py-3 hover:bg-blue-50 transition-colors ${
+                      currentLang === lang.code ? 'bg-blue-100 text-blue-600' : 'text-slate-700'
+                    }`}
+                  >
+                    <img 
+                      src={lang.flag} 
+                      alt={lang.code}
+                      className="object-cover w-8 h-6 rounded shadow-sm"
+                    />
+                    <span className="font-medium">{lang.name}</span>
+                  </button>
+                ))}
+              </div>
+            )}
 
-            </div>
+          </div>
           
 
           <button
